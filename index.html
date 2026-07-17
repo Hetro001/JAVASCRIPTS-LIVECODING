@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japa Savings Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Japa Savings Checker</h1>
+
+    <label>Current Savings (₦)</label>
+    <input type="number" id="currentSavings" placeholder="Enter current savings">
+
+    <label>Monthly Savings (₦)</label>
+    <input type="number" id="monthlySavings" placeholder="Enter monthly savings">
+
+    <label>Select Country</label>
+    <select id="country">
+        <option value="Canada">Canada</option>
+        <option value="UK">UK</option>
+    </select>
+
+    <button onclick="calculateSavings()">Check Plan</button>
+
+    <div id="result"></div>
+
+    <h2>Year-by-Year Savings Tracker</h2>
+    <div id="tracker"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
